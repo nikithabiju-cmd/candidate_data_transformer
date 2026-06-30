@@ -1,0 +1,5 @@
+name,email,phone,current_company,title
+Nikitha Biju Karotupara,nikithabiju006@gmail.com,+91 98765 43210,Eightfold AI,Engineering Intern
+Jane Doe,jane.doe@example.com,+1 555-0199,Google,Software Engineer
+John Smith,john.smith@example.com,555-0202,Microsoft,Product Manager
+Invalid Row,not_an_email,invalid_phone,BrokenCo,

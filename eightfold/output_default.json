@@ -1,0 +1,396 @@
+[
+  {
+    "candidate_id": "492b0f11-d666-4008-8a0a-f3850657c769",
+    "full_name": "Nikitha Biju Karotupara",
+    "emails": [
+      "nikithabiju006@gmail.com",
+      "nikithabiju006@gmail.com"
+    ],
+    "phones": [
+      "+919876543210"
+    ],
+    "location": {
+      "city": "Bengaluru",
+      "region": null,
+      "country": "IN"
+    },
+    "links": {
+      "linkedin": [],
+      "github": [
+        "https://github.com/nikithabiju006"
+      ],
+      "portfolio": [],
+      "other": [
+        "https://nikitha.dev"
+      ]
+    },
+    "headline": "Aspiring AI/ML Engineer | Python enthusiast | Learning React & JavaScript",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "TensorFlow",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "Python",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "HTML",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "Tailwind CSS",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "PyTorch",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      },
+      {
+        "name": "React",
+        "confidence": 0.98,
+        "sources": [
+          "github:nikithabiju006"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Eightfold AI",
+        "title": "Engineering Intern",
+        "start": null,
+        "end": null,
+        "summary": "Identified via Recruiter database records as Engineering Intern."
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "csv_record_migration"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "exact_copy"
+      },
+      {
+        "field": "location",
+        "source": "github:nikithabiju006",
+        "method": "location_parsing"
+      },
+      {
+        "field": "headline",
+        "source": "github:nikithabiju006",
+        "method": "bio_extraction"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "email_normalization"
+      },
+      {
+        "field": "emails",
+        "source": "github:nikithabiju006",
+        "method": "email_normalization"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "phone_normalization"
+      },
+      {
+        "field": "links.github",
+        "source": "github:nikithabiju006",
+        "method": "link_extraction"
+      },
+      {
+        "field": "links.other",
+        "source": "github:nikithabiju006",
+        "method": "link_extraction"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:nikithabiju006",
+        "method": "skill_canonicalization"
+      }
+    ],
+    "overall_confidence": 0.94
+  },
+  {
+    "candidate_id": "e55ff621-91ef-4eac-9fb8-9ea65998c56a",
+    "full_name": "Jane Doe",
+    "emails": [
+      "jane.doe@example.com",
+      "jane.doe@example.com"
+    ],
+    "phones": [
+      "+15550199"
+    ],
+    "location": {
+      "city": "California",
+      "region": null,
+      "country": "US"
+    },
+    "links": {
+      "linkedin": [],
+      "github": [
+        "https://github.com/jane_doe"
+      ],
+      "portfolio": [],
+      "other": []
+    },
+    "headline": "Senior Web Developer | TypeScript & Node.js expert",
+    "years_experience": null,
+    "skills": [
+      {
+        "name": "JavaScript",
+        "confidence": 0.98,
+        "sources": [
+          "github:jane_doe"
+        ]
+      },
+      {
+        "name": "Express.js",
+        "confidence": 0.98,
+        "sources": [
+          "github:jane_doe"
+        ]
+      },
+      {
+        "name": "TypeScript",
+        "confidence": 0.98,
+        "sources": [
+          "github:jane_doe"
+        ]
+      }
+    ],
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Software Engineer",
+        "start": null,
+        "end": null,
+        "summary": "Identified via Recruiter database records as Software Engineer."
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "csv_record_migration"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "exact_copy"
+      },
+      {
+        "field": "location",
+        "source": "github:jane_doe",
+        "method": "location_parsing"
+      },
+      {
+        "field": "headline",
+        "source": "github:jane_doe",
+        "method": "bio_extraction"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "email_normalization"
+      },
+      {
+        "field": "emails",
+        "source": "github:jane_doe",
+        "method": "email_normalization"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "phone_normalization"
+      },
+      {
+        "field": "links.github",
+        "source": "github:jane_doe",
+        "method": "link_extraction"
+      },
+      {
+        "field": "skills",
+        "source": "github:jane_doe",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:jane_doe",
+        "method": "skill_canonicalization"
+      },
+      {
+        "field": "skills",
+        "source": "github:jane_doe",
+        "method": "skill_canonicalization"
+      }
+    ],
+    "overall_confidence": 0.94
+  },
+  {
+    "candidate_id": "9a484fb2-31b5-470e-aca4-538a020f4e7c",
+    "full_name": "John Smith",
+    "emails": [
+      "john.smith@example.com"
+    ],
+    "phones": [
+      "+15550202"
+    ],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": [],
+      "github": [],
+      "portfolio": [],
+      "other": []
+    },
+    "headline": "Product Manager at Microsoft",
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "Microsoft",
+        "title": "Product Manager",
+        "start": null,
+        "end": null,
+        "summary": "Identified via Recruiter database records as Product Manager."
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "csv_record_migration"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "exact_copy"
+      },
+      {
+        "field": "headline",
+        "source": "recruiter_csv",
+        "method": "title_fallback"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter_csv",
+        "method": "email_normalization"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter_csv",
+        "method": "phone_normalization"
+      }
+    ],
+    "overall_confidence": 0.89
+  },
+  {
+    "candidate_id": "9f1e982b-d5f3-49eb-8bbd-989afe4ba4a8",
+    "full_name": "Invalid Row",
+    "emails": [],
+    "phones": [],
+    "location": {
+      "city": null,
+      "region": null,
+      "country": null
+    },
+    "links": {
+      "linkedin": [],
+      "github": [],
+      "portfolio": [],
+      "other": []
+    },
+    "headline": null,
+    "years_experience": null,
+    "skills": [],
+    "experience": [
+      {
+        "company": "BrokenCo",
+        "title": null,
+        "start": null,
+        "end": null,
+        "summary": "Identified via Recruiter database records as None."
+      }
+    ],
+    "education": [],
+    "provenance": [
+      {
+        "field": "experience",
+        "source": "recruiter_csv",
+        "method": "csv_record_migration"
+      },
+      {
+        "field": "full_name",
+        "source": "recruiter_csv",
+        "method": "exact_copy"
+      }
+    ],
+    "overall_confidence": 0.24
+  }
+]

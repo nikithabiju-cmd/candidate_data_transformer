@@ -1,0 +1,29 @@
+{
+  "profile": {
+    "login": "janedoe",
+    "name": "Jane Doe",
+    "email": "jane.doe@example.com",
+    "bio": "Senior Web Developer | TypeScript & Node.js expert",
+    "blog": "",
+    "location": "California, US",
+    "public_repos": 2,
+    "followers": 120,
+    "created_at": "2022-03-10T12:00:00Z"
+  },
+  "repos": [
+    {
+      "name": "express-api",
+      "description": "A typescript api starter using express.",
+      "language": "TypeScript",
+      "stargazers_count": 50,
+      "updated_at": "2026-03-01T12:00:00Z"
+    },
+    {
+      "name": "node-utility",
+      "description": "Useful node utilities written in JavaScript.",
+      "language": "JavaScript",
+      "stargazers_count": 15,
+      "updated_at": "2026-02-15T10:00:00Z"
+    }
+  ]
+}

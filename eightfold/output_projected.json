@@ -1,0 +1,133 @@
+[
+  {
+    "full_name": {
+      "value": "Nikitha Biju Karotupara",
+      "confidence": 0.95,
+      "provenance": [
+        {
+          "source": "recruiter_csv",
+          "method": "exact_copy"
+        }
+      ]
+    },
+    "primary_email": {
+      "value": "nikithabiju006@gmail.com",
+      "confidence": 0.94,
+      "provenance": []
+    },
+    "phone": {
+      "value": "+919876543210",
+      "confidence": 0.94,
+      "provenance": []
+    },
+    "skills": {
+      "value": [
+        "Python",
+        "React",
+        "PyTorch",
+        "HTML",
+        "JavaScript",
+        "TensorFlow",
+        "Tailwind Css"
+      ],
+      "confidence": 0.98,
+      "provenance": [
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:nikithabiju006",
+          "method": "skill_canonicalization"
+        }
+      ]
+    }
+  },
+  {
+    "full_name": {
+      "value": "Jane Doe",
+      "confidence": 0.95,
+      "provenance": [
+        {
+          "source": "recruiter_csv",
+          "method": "exact_copy"
+        }
+      ]
+    },
+    "primary_email": {
+      "value": "jane.doe@example.com",
+      "confidence": 0.94,
+      "provenance": []
+    },
+    "phone": {
+      "value": "+15550199",
+      "confidence": 0.94,
+      "provenance": []
+    },
+    "skills": {
+      "value": [
+        "Express.js",
+        "TypeScript",
+        "JavaScript"
+      ],
+      "confidence": 0.98,
+      "provenance": [
+        {
+          "source": "github:jane_doe",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:jane_doe",
+          "method": "skill_canonicalization"
+        },
+        {
+          "source": "github:jane_doe",
+          "method": "skill_canonicalization"
+        }
+      ]
+    }
+  },
+  {
+    "full_name": {
+      "value": "John Smith",
+      "confidence": 0.95,
+      "provenance": [
+        {
+          "source": "recruiter_csv",
+          "method": "exact_copy"
+        }
+      ]
+    },
+    "primary_email": {
+      "value": "john.smith@example.com",
+      "confidence": 0.89,
+      "provenance": []
+    },
+    "phone": {
+      "value": "+15550202",
+      "confidence": 0.89,
+      "provenance": []
+    },
+    "skills": null
+  }
+]
